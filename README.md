@@ -1,6 +1,6 @@
 # COSTA TECH
 
-Site estático de serviços e assistente de pedido de orçamento. A versão 0.2.0 é uma prévia; não foi implantada. O destino continua sendo GitHub Pages sob `/costa-tech/`.
+Site estático de serviços e assistente de pedido de orçamento. Produção: [COSTA TECH no GitHub Pages](https://aloisiocosta-professor.github.io/costa-tech/).
 
 ## Ver no Windows
 Com Node.js 24 instalado, extraia o ZIP, abra o PowerShell na pasta extraída e execute:
@@ -21,9 +21,9 @@ npm test
 npm run test:web
 ```
 
-Os testes simulam o domínio final e interceptam a tag do Google para não contaminar as métricas. Em localhost, o GA4 fica desligado. Não há recibo do Analytics ou teste em produção nesta prévia. `DESIGN.md` registra as decisões de UX/UI. O GitHub Actions está preparado para testar PRs, sem implantação automática por este workflow. Não suba capturas de teste, ferramentas locais ou `node_modules`.
+Os testes simulam o domínio final e interceptam a tag do Google para não contaminar as métricas. Em localhost, o GA4 fica desligado. Não há recibo do Analytics ou teste em produção nesta prévia. `DESIGN.md` registra as decisões de UX/UI. O GitHub Actions testa PRs e publica em GitHub Pages somente a partir de `main`, depois da validação. O artefato contém apenas arquivos públicos do site e `versao.json` identifica o commit publicado. Não suba capturas de teste, ferramentas locais ou `node_modules`.
 
 ## Publicar
 Para entender as branches, aprovações e o caminho de release, consulte [GitFlow](GITFLOW.md).
 
-Após revisão e autorização, use PR, Conventional Commits e a versão SemVer correspondente. Mantenha o GitHub Pages com a configuração do projeto. Atualize a versão de cache em `sw.js` ao publicar uma versão com alterações nos arquivos offline. Confira o site renderizado, o manifesto, o consentimento e o carregamento offline no endereço final.
+Após revisão e autorização, use PR, Conventional Commits e a versão SemVer correspondente. Em Settings → Pages, mantenha a origem GitHub Actions. Verifique a execução do workflow e confirme `versao.json` no site publicado. Atualize a versão de cache em `sw.js` ao publicar uma versão com alterações nos arquivos offline. Confira o site renderizado, o manifesto, o consentimento e o carregamento offline no endereço final.
