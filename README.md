@@ -13,6 +13,12 @@ Abra http://127.0.0.1:4173/costa-tech/ no navegador. O servidor escuta apenas na
 
 A interface de terminal é opcional: `node tools/orcamento-terminal.mjs`. Ela aceita um número para escolher o serviço, `/voltar` para voltar e `0` para sair do menu. Nada é enviado. O modo offline exige uma primeira visita conectada e só cobre o site e o resumo, não o envio de e-mail. A instalação depende do navegador; os requisitos foram checados no Chromium, não em um aparelho iOS.
 
+## Primeira verificação da prévia
+
+Escolha um serviço e preencha o orçamento com dados fictícios. Copie o resumo e confira se o texto mantém o serviço e os requisitos informados. Encerre antes de enviar e-mail. Em seguida, após a primeira visita conectada, recarregue sem rede: o resumo deve continuar funcionando; o envio não faz parte do modo offline.
+
+Problemas na prévia: abra a URL com `/costa-tech/` no final; se o terminal informar que a porta está em uso, encerre a outra sessão antes de reiniciar. A identificação da versão implantada fica em [versao.json](https://aloisiocosta-professor.github.io/costa-tech/versao.json). Um resultado na prévia não comprova o deploy.
+
 ## Verificar
 ```sh
 npm ci
