@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f6ee">
+<meta name="description" content="COSTA TECH: desenvolvimento de software, automação de processos, consultoria tecnológica e capacitação em informática com orçamento personalizado.">
+<title>COSTA TECH | Software, automação e consultoria</title>
+<link rel="icon" href="./marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./estilo.css">
+<script src="./site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#principal">Ir para o conteúdo</a>
+<header class="top wrap">
+  <a class="brand" href="#inicio"><img src="./marca.svg" width="34" height="34" alt=""> COSTA TECH</a>
+  <nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#processo">Como funciona</a><a href="#orcamento">Orçamento <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="principal">
+<section class="hero wrap" id="inicio" aria-labelledby="titulo">
+ <div class="hero-copy">
+  <p class="eyebrow"><span></span> Tecnologia da informação</p>
+  <h1 id="titulo">Tecnologia para o seu <em>dia a dia.</em></h1>
+  <p class="intro">Criamos software sob medida, automatizamos tarefas repetitivas e ajudamos sua equipe a escolher e usar as ferramentas certas.</p>
+  <a class="button" href="#orcamento">Preparar pedido de orçamento <span aria-hidden="true">↗</span></a>
+ </div>
+ <div class="hero-art" aria-hidden="true">
+  <div class="art-header"><span>CT / TECNOLOGIA APLICADA</span><span class="light"></span></div>
+  <svg viewBox="0 0 480 280" fill="none" focusable="false">
+    <defs><pattern id="grade" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#465147" stroke-width="1"/></pattern></defs>
+    <rect width="480" height="280" fill="url(#grade)"/>
+    <path d="M0 192h84l40-40h63m293-78h-94l-41 41h-55M0 82h97l45 45h45m293 76h-99l-47-47h-44" stroke="#7f9175" stroke-width="2"/>
+    <path d="M240 0v67m0 145v68" stroke="#7f9175" stroke-width="2"/>
+    <rect x="175" y="75" width="130" height="130" rx="22" fill="#151c17" stroke="#4e6548"/>
+    <rect x="188" y="88" width="104" height="104" rx="14" fill="#cffa78"/>
+    <path d="m220 121-18 19 18 19m40-38 18 19-18 19m-12-48-16 58" stroke="#18291c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#cffa78"><circle cx="97" cy="82" r="4"/><circle cx="84" cy="192" r="4"/><circle cx="386" cy="74" r="4"/><circle cx="381" cy="203" r="4"/><circle cx="240" cy="38" r="4"/><circle cx="240" cy="245" r="4"/></g>
+  </svg>
+  <div class="art-footer"><span>SOFTWARE</span><span>AUTOMAÇÃO</span><span>CONSULTORIA</span><span>CAPACITAÇÃO</span></div>
+ </div>
+</section>
+<section class="services wrap" id="servicos" aria-labelledby="st">
+ <div class="section-head"><p class="eyebrow"><span></span> O que fazemos</p><h2 id="st">Como podemos ajudar</h2></div>
+ <div class="service-grid">
+  <article><p class="index">01 / SOFTWARE</p><h3>Desenvolvimento de software</h3><p>Sistemas e aplicações que se encaixam no seu fluxo de trabalho, do levantamento dos requisitos à entrega.</p></article>
+  <article><p class="index">02 / AUTOMAÇÃO</p><h3>Automação de processos</h3><p>Integração de ferramentas e automação de tarefas repetitivas, como organizar dados ou gerar relatórios.</p></article>
+  <article><p class="index">03 / CONSULTORIA</p><h3>Consultoria tecnológica</h3><p>Análise do cenário atual e recomendações para escolher ferramentas e priorizar melhorias.</p></article>
+  <article><p class="index">04 / CAPACITAÇÃO</p><h3>Capacitação em informática</h3><p>Treinamentos práticos adaptados às ferramentas e às atividades da sua equipe.</p></article>
+ </div>
+</section>
+<section class="process" id="processo" aria-labelledby="pt"><div class="wrap">
+ <div class="section-head"><p class="eyebrow"><span></span> Como contratamos</p><h2 id="pt">Do problema à proposta</h2><p>O valor é definido por projeto ou serviço, de acordo com a complexidade e os requisitos.</p></div>
+ <ol>
+  <li><h3>Entendemos a necessidade</h3><p>Você conta o que precisa resolver, quem vai usar a solução e o que já existe.</p></li>
+  <li><h3>Definimos o escopo</h3><p>Organizamos prioridades, requisitos e o que precisa ser entregue.</p></li>
+  <li><h3>Montamos o orçamento</h3><p>A proposta é personalizada conforme o escopo combinado.</p></li>
+ </ol>
+</div></section>
+<section class="quote wrap" id="orcamento" aria-labelledby="qt">
+ <div><p class="eyebrow"><span></span> Comece por aqui</p><h2 id="qt">O que você precisa resolver?</h2><p>Monte um resumo para enviar pelo canal em que você conheceu a COSTA TECH. Este site não envia nem armazena os dados preenchidos.</p></div>
+ <form id="pedido">
+  <label for="servico">Serviço de interesse</label>
+  <select id="servico" name="servico" required><option value="">Selecione um serviço</option><option>Desenvolvimento de software</option><option>Automação de processos</option><option>Consultoria tecnológica</option><option>Capacitação em informática</option><option>Ainda não sei</option></select>
+  <label for="objetivo">O que você quer resolver?</label>
+  <textarea id="objetivo" name="objetivo" rows="4" maxlength="1500" required placeholder="Ex.: Quero automatizar o relatório que hoje preparo manualmente toda semana."></textarea>
+  <button class="button" id="gerar" type="button" hidden>Gerar resumo <span aria-hidden="true">↗</span></button>
+  <noscript><p>Com o JavaScript desativado, copie o nome do serviço e sua descrição manualmente.</p></noscript>
+  <div id="resultado" hidden><label for="resumo">Resumo pronto para enviar</label><textarea rows="5" id="resumo" readonly></textarea><button id="copiar" class="secondary" type="button">Copiar resumo</button></div>
+  <p id="status" role="status"></p>
+ </form>
+</section>
+</main>
+<footer class="wrap foot"><a class="brand" href="#inicio"><img src="./marca.svg" width="26" height="26" alt=""> COSTA TECH</a><p>Desenvolvimento · Automação · Consultoria · Capacitação</p><a href="#inicio">Voltar ao início ↑</a></footer>
+</body></html>
+
