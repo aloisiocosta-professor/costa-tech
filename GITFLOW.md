@@ -14,4 +14,4 @@
 4. Vincule a issue no PR, descreva os testes e corrija os checks antes de mesclar. O GitHub Actions valida a rota da branch, roda testes Node e Playwright e guarda as evidências.
 5. SemVer: PATCH para correção compatível; MINOR para nova funcionalidade compatível; MAJOR para mudança incompatível. Uma versão em `develop` não é uma release publicada.
 
-O workflow verifica a rota de PRs para `develop` e `main`; ele não faz deploy. Enquanto regras de proteção do GitHub não tornarem os checks obrigatórios, não trate essas verificações como bloqueio de push direto. O repositório mantém a origem de deploy existente e a branch histórica `publicacao` não integra o fluxo novo.
+O workflow verifica a rota de PRs para `develop` e `main`. Em `main`, testa novamente, monta apenas os arquivos públicos, publica no GitHub Pages e verifica o commit servido em `versao.json`. Enquanto regras de proteção do GitHub não tornarem os checks obrigatórios, não trate essas verificações como bloqueio de push direto. O GitHub Pages deve usar GitHub Actions como origem. A branch histórica `publicacao` não integra o fluxo novo.
