@@ -3,158 +3,100 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5f6ee">
-<meta name="description" content="COSTA TECH: desenvolvimento de software, automação de processos, consultoria tecnológica e capacitação em informática com orçamento personalizado.">
-<title>COSTA TECH | Software, automação e consultoria</title>
+<meta name="theme-color" content="#152820">
+<meta name="description" content="Software sob medida, automação, consultoria e capacitação. Conte o que você precisa resolver e prepare seu pedido de orçamento com a COSTA TECH.">
+<title>COSTA TECH | Tecnologia para o seu trabalho</title>
 <link rel="icon" href="./marca.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="manifest" href="./app.webmanifest">
 <link rel="stylesheet" href="./estilo.css">
-<script src="./site.js" defer></script>
+<script src="./metricas.js" defer></script>
+<script type="module" src="./site.js"></script>
 </head>
 <body>
 <a class="skip" href="#principal">Ir para o conteúdo</a>
-<header class="top wrap">
-  <a class="brand" href="#inicio"><img src="./marca.svg" width="34" height="34" alt=""> COSTA TECH</a>
-  <nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#processo">Como funciona</a><a href="#orcamento">Orçamento <span aria-hidden="true">↗</span></a></nav>
+<header class="site-header">
+  <div class="wrap top">
+    <a class="brand" href="./" aria-label="COSTA TECH, início"><img src="./marca.svg" width="34" height="34" alt=""> COSTA <span>TECH</span></a>
+    <nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#processo">Como funciona</a><a class="nav-cta" href="#orcamento">Orçamento <svg class="arrow" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M5 4h7v7"/></svg></a></nav>
+  </div>
 </header>
-<aside class="wrap" id="metricas-aviso" aria-labelledby="metricas-titulo" hidden style="padding-block:1rem;border-bottom:1px solid var(--line)">
- <div class="section-head" style="margin-bottom:.75rem"><h2 id="metricas-titulo" style="font-size:1.25rem;letter-spacing:normal">Métricas opcionais</h2>
- <p>Se você aceitar, usamos o Google Analytics e cookies para entender as visitas ao site. Você pode recusar e usar o site normalmente.</p></div>
- <button class="secondary" id="metricas-recusar" type="button">Recusar métricas</button>
- <button class="secondary" id="metricas-aceitar" type="button">Aceitar métricas</button>
-</aside>
-<main id="principal">
-<section class="hero wrap" id="inicio" aria-labelledby="titulo">
- <div class="hero-copy">
-  <p class="eyebrow"><span></span> Tecnologia da informação</p>
-  <h1 id="titulo">Tecnologia para o seu <em>dia a dia.</em></h1>
-  <p class="intro">Criamos software sob medida, automatizamos tarefas repetitivas e ajudamos sua equipe a escolher e usar as ferramentas certas.</p>
-  <a class="button" href="#orcamento">Preparar pedido de orçamento <span aria-hidden="true">↗</span></a>
- </div>
- <div class="hero-art" aria-hidden="true">
-  <div class="art-header"><span>CT / TECNOLOGIA APLICADA</span><span class="light"></span></div>
-  <svg viewBox="0 0 480 280" fill="none" focusable="false">
-    <defs><pattern id="grade" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#465147" stroke-width="1"/></pattern></defs>
-    <rect width="480" height="280" fill="url(#grade)"/>
-    <path d="M0 192h84l40-40h63m293-78h-94l-41 41h-55M0 82h97l45 45h45m293 76h-99l-47-47h-44" stroke="#7f9175" stroke-width="2"/>
-    <path d="M240 0v67m0 145v68" stroke="#7f9175" stroke-width="2"/>
-    <rect x="175" y="75" width="130" height="130" rx="22" fill="#151c17" stroke="#4e6548"/>
-    <rect x="188" y="88" width="104" height="104" rx="14" fill="#cffa78"/>
-    <path d="m220 121-18 19 18 19m40-38 18 19-18 19m-12-48-16 58" stroke="#18291c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <g fill="#cffa78"><circle cx="97" cy="82" r="4"/><circle cx="84" cy="192" r="4"/><circle cx="386" cy="74" r="4"/><circle cx="381" cy="203" r="4"/><circle cx="240" cy="38" r="4"/><circle cx="240" cy="245" r="4"/></g>
-  </svg>
-  <div class="art-footer"><span>SOFTWARE</span><span>AUTOMAÇÃO</span><span>CONSULTORIA</span><span>CAPACITAÇÃO</span></div>
- </div>
-</section>
-<section class="services wrap" id="servicos" aria-labelledby="st">
- <div class="section-head"><p class="eyebrow"><span></span> O que fazemos</p><h2 id="st">Como podemos ajudar</h2></div>
- <div class="service-grid">
-  <article><p class="index">01 / SOFTWARE</p><h3>Desenvolvimento de software</h3><p>Sistemas e aplicações que se encaixam no seu fluxo de trabalho, do levantamento dos requisitos à entrega.</p></article>
-  <article><p class="index">02 / AUTOMAÇÃO</p><h3>Automação de processos</h3><p>Integração de ferramentas e automação de tarefas repetitivas, como organizar dados ou gerar relatórios.</p></article>
-  <article><p class="index">03 / CONSULTORIA</p><h3>Consultoria tecnológica</h3><p>Análise do cenário atual e recomendações para escolher ferramentas e priorizar melhorias.</p></article>
-  <article><p class="index">04 / CAPACITAÇÃO</p><h3>Capacitação em informática</h3><p>Treinamentos práticos adaptados às ferramentas e às atividades da sua equipe.</p></article>
- </div>
-</section>
-<section class="process" id="processo" aria-labelledby="pt"><div class="wrap">
- <div class="section-head"><p class="eyebrow"><span></span> Como contratamos</p><h2 id="pt">Do problema à proposta</h2><p>O valor é definido por projeto ou serviço, de acordo com a complexidade e os requisitos.</p></div>
- <ol>
-  <li><h3>Entendemos a necessidade</h3><p>Você conta o que precisa resolver, quem vai usar a solução e o que já existe.</p></li>
-  <li><h3>Definimos o escopo</h3><p>Organizamos prioridades, requisitos e o que precisa ser entregue.</p></li>
-  <li><h3>Montamos o orçamento</h3><p>A proposta é personalizada conforme o escopo combinado.</p></li>
- </ol>
-</div></section>
-<section class="quote wrap" id="orcamento" aria-labelledby="qt">
- <div><p class="eyebrow"><span></span> Comece por aqui</p><h2 id="qt">O que você precisa resolver?</h2><p>Monte e copie um resumo ou fale direto com a COSTA TECH. Este site não envia nem armazena os dados preenchidos.</p><p><a href="mailto:aloisiocosta.professor@gmail.com?subject=Pedido%20de%20or%C3%A7amento%20%7C%20COSTA%20TECH" style="overflow-wrap:anywhere">aloisiocosta.professor@gmail.com</a></p></div>
- <form id="pedido">
-  <label for="servico">Serviço de interesse</label>
-  <select id="servico" name="servico" required><option value="">Selecione um serviço</option><option>Desenvolvimento de software</option><option>Automação de processos</option><option>Consultoria tecnológica</option><option>Capacitação em informática</option><option>Ainda não sei</option></select>
-  <label for="objetivo">O que você quer resolver?</label>
-  <textarea id="objetivo" name="objetivo" rows="4" maxlength="1500" required placeholder="Ex.: Quero automatizar o relatório que hoje preparo manualmente toda semana."></textarea>
-  <button class="button" id="gerar" type="button" hidden>Gerar resumo <span aria-hidden="true">↗</span></button>
-  <noscript><p>Com o JavaScript desativado, copie o nome do serviço e sua descrição manualmente.</p></noscript>
-  <div id="resultado" hidden><label for="resumo">Resumo pronto para enviar</label><textarea rows="5" id="resumo" readonly></textarea><button id="copiar" class="secondary" type="button">Copiar resumo</button></div>
-  <p id="status" role="status"></p>
- </form>
-</section>
+<main id="principal" tabindex="-1">
+  <section class="hero" aria-labelledby="titulo">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+
+        <h1 id="titulo">Menos tarefas repetitivas.<br><span>Mais tempo para o que importa.</span></h1>
+        <p class="intro">Software sob medida, automação de processos, consultoria e capacitação. Começamos pelo que sua equipe precisa resolver.</p>
+        <a class="button" href="#orcamento">Preparar pedido de orçamento <svg class="arrow" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M5 4h7v7"/></svg></a>
+      </div>
+      <aside class="route" aria-labelledby="route-title">
+        <div class="route-head"><span>GUIA DE SERVIÇOS</span><span aria-hidden="true">CT / 01</span></div>
+        <h2 id="route-title">Por onde<br>começamos?</h2>
+        <ol>
+          <li><a href="#software"><span aria-hidden="true">01</span> Criar um sistema <svg class="arrow" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l8 8M5 12h7V5"/></svg></a></li>
+          <li><a href="#automacao"><span aria-hidden="true">02</span> Automatizar uma tarefa <svg class="arrow" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l8 8M5 12h7V5"/></svg></a></li>
+          <li><a href="#consultoria"><span aria-hidden="true">03</span> Escolher uma solução <svg class="arrow" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l8 8M5 12h7V5"/></svg></a></li>
+          <li><a href="#capacitacao"><span aria-hidden="true">04</span> Treinar a equipe <svg class="arrow" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l8 8M5 12h7V5"/></svg></a></li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+  <p class="wrap network" id="rede" role="status" hidden>Sem conexão. Você ainda pode consultar os serviços e preparar seu resumo. O envio por e-mail depende do seu aplicativo e da conexão.</p>
+  <section class="wrap services" id="servicos" aria-labelledby="st">
+    <div class="section-head"><h2 id="st">Quatro formas de ajudar</h2><p>Encontre o serviço que mais se aproxima do seu problema.</p></div>
+    <article class="service" id="software"><span class="num" aria-hidden="true">01</span><div><h3>Desenvolvimento de software</h3><p>Sistemas e aplicações que se encaixam no seu fluxo de trabalho, do levantamento dos requisitos à entrega.</p></div><a href="#orcamento" data-servico="software" aria-label="Pedir orçamento de desenvolvimento de software">Pedir orçamento <svg class="arrow" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M5 4h7v7"/></svg></a></article>
+    <article class="service" id="automacao"><span class="num" aria-hidden="true">02</span><div><h3>Automação de processos</h3><p>Organize dados, gere relatórios ou conecte ferramentas sem repetir o mesmo trabalho à mão.</p></div><a href="#orcamento" data-servico="automacao" aria-label="Pedir orçamento de automação de processos">Pedir orçamento <svg class="arrow" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M5 4h7v7"/></svg></a></article>
+    <article class="service" id="consultoria"><span class="num" aria-hidden="true">03</span><div><h3>Consultoria tecnológica</h3><p>Entenda o cenário atual, compare ferramentas e decida qual melhoria faz sentido priorizar.</p></div><a href="#orcamento" data-servico="consultoria" aria-label="Pedir orçamento de consultoria tecnológica">Pedir orçamento <svg class="arrow" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M5 4h7v7"/></svg></a></article>
+    <article class="service" id="capacitacao"><span class="num" aria-hidden="true">04</span><div><h3>Capacitação em informática</h3><p>Treinamentos práticos adaptados às ferramentas e às atividades da sua equipe.</p></div><a href="#orcamento" data-servico="capacitacao" aria-label="Pedir orçamento de capacitação em informática">Pedir orçamento <svg class="arrow" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M5 4h7v7"/></svg></a></article>
+  </section>
+  <section class="process" id="processo" aria-labelledby="pt">
+    <div class="wrap"><div class="section-head"><h2 id="pt">Do problema à proposta</h2><p>O orçamento é personalizado. O valor depende do escopo, da complexidade e dos requisitos.</p></div>
+      <ol><li><h3>Você conta o problema</h3><p>Diga o que precisa mudar, quem vai usar a solução e o que já existe.</p></li><li><h3>Definimos o escopo</h3><p>Organizamos prioridades, requisitos e entregas.</p></li><li><h3>Montamos a proposta</h3><p>Você recebe um orçamento com base no escopo combinado.</p></li></ol>
+    </div>
+  </section>
+  <section class="wrap quote" id="orcamento" aria-labelledby="qt">
+    <div class="section-head"><h2 id="qt">O que você precisa resolver?</h2><p>Prepare um resumo aqui ou fale direto com a COSTA TECH.</p><p><a class="email" href="mailto:aloisiocosta.professor@gmail.com?subject=Pedido%20de%20or%C3%A7amento%20%7C%20COSTA%20TECH">aloisiocosta.professor@gmail.com</a></p></div>
+    <div id="quote-panel" class="quote-panel">
+      <form id="pedido" aria-labelledby="form-title" novalidate autocomplete="off" hidden>
+        <h3 id="form-title">Prepare seu pedido</h3>
+        <p id="form-note">O texto fica nesta página até você decidir copiá-lo. O site não envia o pedido.</p>
+        <label for="servico">Serviço de interesse <span class="hint">(obrigatório)</span></label>
+        <select id="servico" required aria-describedby="servico-erro"><option value="">Selecione um serviço</option><option value="software">Desenvolvimento de software</option><option value="automacao">Automação de processos</option><option value="consultoria">Consultoria tecnológica</option><option value="capacitacao">Capacitação em informática</option><option value="indefinido">Ainda não sei</option></select>
+        <p class="erro" id="servico-erro" hidden></p>
+        <label for="objetivo">O que você quer resolver? <span class="hint">(obrigatório)</span></label>
+        <p class="hint" id="objetivo-dica">Ex.: preparo um relatório à mão toda semana e quero automatizá-lo. Limite: 1.500 caracteres.</p>
+        <textarea id="objetivo" rows="4" maxlength="1500" required aria-describedby="objetivo-dica objetivo-erro"></textarea>
+        <p class="erro" id="objetivo-erro" hidden></p>
+        <button class="button" id="gerar" type="submit">Gerar resumo <svg class="arrow" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M5 4h7v7"/></svg></button>
+        <p id="status" role="status"></p>
+      </form>
+      <noscript><p>Com o JavaScript desativado, use o e-mail ao lado para descrever seu pedido.</p></noscript>
+      <div id="resultado" hidden>
+        <label for="resumo">Resumo pronto para copiar</label>
+        <textarea rows="6" id="resumo" readonly></textarea>
+        <button id="copiar" class="secondary" type="button">Copiar resumo</button>
+        <p id="copia-status" role="status"></p>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="wrap foot"><a class="brand" href="#inicio"><img src="./marca.svg" width="26" height="26" alt=""> COSTA TECH</a><p>Desenvolvimento · Automação · Consultoria · Capacitação</p><a href="#inicio">Voltar ao início ↑</a></footer>
-<div class="wrap" style="padding-bottom:1.4rem">
- <details id="privacidade"><summary>Privacidade e preferências de métricas</summary>
- <p>O Google Analytics só é carregado após sua aceitação. Usamos métricas de visita, sem ativar publicidade personalizada. O gerador de orçamento funciona no seu navegador e não envia o texto digitado. O e-mail de contato abre o seu aplicativo de e-mail.</p>
- <p><a href="https://policies.google.com/privacy?hl=pt-BR">Como o Google trata dados</a></p>
- <button class="secondary" id="metricas-alterar" type="button" hidden>Alterar preferência de métricas</button>
- </details>
-</div>
-<script>
-(() => {
-  'use strict';
-  const id = 'G-YTLDQBTWZV';
-  const key = 'costa-tech-metricas-v1';
-  const notice = document.getElementById('metricas-aviso');
-  const settings = document.getElementById('metricas-alterar');
-  let preference = null;
-  try { preference = localStorage.getItem(key); } catch {}
-  let active = false;
-  const analyticsOrigin = 'https://www.googletagmanager.com';
-  function enableAnalytics() {
-    window['ga-disable-' + id] = false;
-    if (active) return;
-    active = true;
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { window.dataLayer.push(arguments); }
-    const adsOff = { ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied' };
-    gtag('consent','default',{ ...adsOff, analytics_storage:'denied' });
-    gtag('consent','update',{ ...adsOff, analytics_storage:'granted' });
-    gtag('js',new Date());
-    let referrer = '';
-    try { if (document.referrer) referrer = new URL(document.referrer).origin; } catch {}
-    gtag('config',id,{
-      allow_google_signals:false,
-      allow_ad_personalization_signals:false,
-      page_location:location.origin + location.pathname,
-      page_referrer:referrer,
-      cookie_path:'/costa-tech/',
-      cookie_domain:location.hostname,
-      cookie_prefix:'costatech',
-      cookie_flags:'SameSite=Lax;Secure'
-    });
-    const tag = document.createElement('script');
-    tag.async = true;
-    tag.referrerPolicy = 'no-referrer';
-    tag.src = analyticsOrigin + '/gtag/js?id=' + encodeURIComponent(id);
-    document.head.appendChild(tag);
-  }
-  function choose(value) {
-    const stop = value === 'no' && active;
-    preference = value;
-    if (stop) {
-      window['ga-disable-' + id] = true;
-      for (const name of document.cookie.split(';').map(part => part.split('=')[0].trim())) {
-        if (/^costatech_ga(?:_|$)/.test(name)) {
-          document.cookie = name + '=; Max-Age=0; Path=/costa-tech/; Secure; SameSite=Lax';
-          document.cookie = name + '=; Max-Age=0; Path=/costa-tech/; Domain=' +
-            location.hostname + '; Secure; SameSite=Lax';
-        }
-      }
-    }
-    notice.hidden = true;
-    let saved = false;
-    try { localStorage.setItem(key,value); saved = true; } catch {}
-    if (stop && saved) location.reload();
-    if (value === 'yes') enableAnalytics();
-    if (!stop) { const target = document.getElementById('principal'); target.setAttribute('tabindex','-1'); target.focus({preventScroll:true}); }
-  }
-  document.getElementById('metricas-aceitar').addEventListener('click',() => choose('yes'));
-  document.getElementById('metricas-recusar').addEventListener('click',() => choose('no'));
-  settings.hidden = false;
-  settings.addEventListener('click',() => {
-    notice.hidden = false;
-    document.getElementById('metricas-recusar').focus();
-  });
-  if (preference === 'yes') enableAnalytics();
-  else if (preference !== 'no') notice.hidden = false;
-})();
-</script>
-</body></html>
-
-
-<!-- O link de orçamento abre o aplicativo de e-mail do visitante sem enviar mensagens automaticamente. -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div><a class="brand" href="./"><img src="./marca.svg" width="32" height="32" alt=""> COSTA <span>TECH</span></a><p>Software · Automação · Consultoria · Capacitação</p></div>
+    <div>
+      <details id="instalacao"><summary>Adicionar à tela inicial</summary><p id="install-info">Se disponível, use a opção de instalação no menu do navegador. No iPhone, no Safari, procure “Adicionar à Tela de Início” no menu Compartilhar.</p><button class="secondary" id="instalar" type="button" hidden>Instalar COSTA TECH</button><p id="install-status" role="status"></p></details>
+      <details id="privacidade"><summary>Privacidade e métricas</summary><p id="preview-metricas" hidden>As métricas estão desativadas nesta prévia.</p>
+        <p>O Google Analytics só carrega se você aceitar. O gerador não envia nem salva o texto em armazenamento local. O e-mail abre no seu aplicativo de e-mail.</p>
+        <button class="secondary" id="metricas-alterar" type="button" hidden>Alterar preferência de métricas</button>
+        <p><a href="https://policies.google.com/privacy?hl=pt-BR">Como o Google trata dados</a></p>
+      </details>
+      <aside id="metricas-aviso" aria-labelledby="metricas-titulo" hidden>
+        <h2 id="metricas-titulo" tabindex="-1">Métricas opcionais</h2><p>Usamos o Google Analytics e cookies para entender as visitas se você aceitar. Recusar não impede o uso do site.</p>
+        <div class="consent-buttons"><button class="secondary" id="metricas-recusar" type="button">Recusar métricas</button><button class="secondary" id="metricas-aceitar" type="button">Aceitar métricas</button></div>
+      </aside>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
