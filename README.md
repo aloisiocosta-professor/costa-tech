@@ -1,14 +1,14 @@
 # COSTA TECH
 
-Site institucional estático, sem dependências de terceiros ou coleta de dados pelo formulário.
+Site institucional estático: desenvolvimento de software, automação de processos, consultoria tecnológica e capacitação em informática.
+
+- [Site público](https://aloisiocosta-professor.github.io/costa-tech/)
+- Contato para orçamento: aloisiocosta.professor@gmail.com
 
 ## Prévia local
 
-Execute `python -m http.server 8000` na pasta e abra `http://localhost:8000`.
+Execute `python -m http.server 8000` e abra `http://localhost:8000`.
 
-## GitHub Pages
+## Publicação
 
-Envie estes arquivos à raiz da branch `main` de um repositório público. Em Settings → Pages, selecione Deploy from a branch, `main`, `/(root)` e Save.
-
-O formulário gera texto no navegador. Para habilitar contato direto, adicione um canal comercial autorizado à seção de orçamento.
-
+O GitHub Pages publica a raiz da branch `main`. O gerador de resumo funciona no navegador, sem armazenar nem enviar dados. O link de e-mail abre o aplicativo de e-mail do visitante.
